@@ -202,6 +202,12 @@ Secret redaction is best-effort, not a guarantee. Always review generated contex
 
 ---
 
+## Related
+
+- [`diffpack`](https://github.com/Colors9527/diffpack): pack only Git diffs and changed files for AI-assisted code review.
+
+---
+
 ## Contributing
 
 PRs are welcome. Good first issues:
